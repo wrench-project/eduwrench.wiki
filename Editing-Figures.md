@@ -70,3 +70,7 @@ To export the SVG after you have made changes, follow these steps:
 <img width="413" alt="screen shot 2018-10-09 at 10 48 46 am" src="https://user-images.githubusercontent.com/19616012/46697733-0480cd00-cbb1-11e8-89c5-92400b503b54.png">
 
 4. Usually, the file you exported will be saved to `Downloads`. Replace the original SVG with the new SVG, the commit the changes to master.
+
+## Sourcing Icons
+
+Icons used in the figures can be found on draw.io by typing in the desired object (for example "tower server") into the search bar on the left toolbar and progressing through "More Results". 

@@ -3,20 +3,9 @@ This is an outline of the current plan for new module organization for Thrust A 
 ### Meta-Module: Single-Core Computing
  
   - [X] Module #1: work/speed/time
-  
   - [X] Module #2: time-sharing
-   
   - [X] Module #3: RAM limits
- 
   - [X] Module #4: I/O
-    - TODO:
-       - [X] Come up with a narrative
-       - [X] Implement a simulator
-       - [ ] Make it visualizable
-          - [X] Implement necessary time stamps (reads and writes)
-          - [X] Output to JSON
-          - [ ] Update Dashboard code / viz code
-
   - [X] Module #5: Capstone project
   - [ ] Discussion with open-ended practice questions?
 
@@ -29,8 +18,6 @@ This is an outline of the current plan for new module organization for Thrust A 
   - [X] Module #7: Capstone Project
   - [ ] Discussion with open-ended practice questions?
     
-
-
 ### Distributed Computing:
 
   - [X] Module #1: Networking  _(On site: Module C)_
@@ -64,6 +51,7 @@ This is an outline of the current plan for new module organization for Thrust A 
 
   - Module #4: Workflows
     - TODO: 
+      - [ ] De-Cyberinfrastructure the narrative
       - [ ] Come with narrative (update existing narrative)
       - [ ] Add mixed parallelism (data- and task-)
       - [ ] Develop simulator (update existing simulator?)

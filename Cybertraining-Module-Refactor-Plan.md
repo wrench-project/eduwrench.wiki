@@ -18,62 +18,16 @@ This is an outline of the current plan for new module organization for Thrust A 
           - [ ] Update Dashboard code / viz code
 
   - [X] Module #5: Capstone project
-    
+  - [ ] Discussion with open-ended practice questions?
 
 ### Meta-Module: Multi-Core Computing
 
-  - [X] Module #1: Parallelism _(On site: Module B)_
-    - n cores, m identical tasks that only do CPU
-    - speedup, efficiency
-    - One source of efficiency loss: idle time (e.g., 5 tasks, 2 cores)
-   
-  - [X] Module #2: Parallelism and RAM _(On site: Module B)_
-    - RAM constraints can cause idle time
-    
-  - [ ] Module #3: Parallelism and I/O
-    - I/O resource are shared: could increase CPU idle time
-    - Overlap of I/O and computation
-    - TODO: 
-      - [X] Come with narrative
-      - [ ] Develop simulator
-
-  - [ ] Module #4: Task dependencies (Task Graphs, just with "control dependencies")
-    - Another source of parallel efficiency loss
-    - TODO: 
-      - [ ] Come with narrative
-      - [ ] Develop simulator 
- 
-  - [ ] Module #5: Parallelization and Amdahl's law
-    - So far, we've considered 1-core tasks ab initio
-    - Some times these come about naturally (e.g., example with multiple files)
-    - But some times, and application works on a single datum
-    - The application is thus inherently sequential, and must be parallelized!
-    - This is known to be difficult (see courses to learn how to write code)
-    - Amdahl's Law
-    - TODO: 
-      - [ ] Develop Narrative (No simulator)
-
-  - [ ] Module #6: Task and Data Parallelism, and mixing them!
-    - TODO:
-      - [ ] Develop Narrative
-        - Explain task- vs. data-parallelism
-        - Explain why it's complicated  (combinatorial)
-        - Give an example application?
-      - [ ] Develop Simulation
-        - A 3-core machine
-        - Two tasks, each of them runnable on 1 to 3 cores (with different efficiencies!)
-        - Just allows to pick #cores per task (not useful to leave a core idle if no need)
-        - Three options:
-          - parallel: 1 + 2
-          - parallel: 2 + 1
-          - sequential: 3+3
- 
-
-  - [ ] Module #7: Capstone Project
-    - hardware upgrades, applications re-factor, money
-    - TODO: 
-      - [ ] Come with narrative
-      - [ ] Develop simulator 
+  - [X] Module #1: Parallelism 
+  - [X] Module #2: Parallelism and RAM and I/O
+  - [X] Module #4: Task dependencies
+  - [X] Module #5: Data-parallelism and Amdahl's law
+  - [X] Module #7: Capstone Project
+  - [ ] Discussion with open-ended practice questions?
     
 
 
@@ -99,22 +53,19 @@ This is an outline of the current plan for new module organization for Thrust A 
     - **Captsone**: you pay $1  per core-hour
 
     - [ ] A simulator for the above: Question: Use the Master-Worker simulator?
-
+    - [ ] Discussion with open-ended practice questions?
 
   - [ ] Module #3: Master Worker independent tasks
     - Data Locality
     - TODO: 
       - [ ] Come with narrative
       - [ ] Develop simulator
+      - [ ] Discussion with open-ended practice questions?
 
-  - Module #4: Master Worker Dependent tasks
+  - Module #4: Workflows
     - TODO: 
-      - [ ] Decide whether this is redundant with #5
-      - [ ] Come with narrative
-      - [ ] Develop simulator 
-
-  - Module #5: Workflows
-    - TODO: 
-      - [ ] Come with narrative
-      - [ ] Develop simulator 
+      - [ ] Come with narrative (update existing narrative)
+      - [ ] Add mixed parallelism (data- and task-)
+      - [ ] Develop simulator (update existing simulator?)
+      - [ ] Discussion with open-ended practice questions?
  

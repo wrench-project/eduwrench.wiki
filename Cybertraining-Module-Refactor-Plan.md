@@ -23,9 +23,7 @@ This is an outline of the current plan for new module organization for Thrust A 
   - [X] Module #1: Networking  _(On site: Module C)_
     
   - [X] Module #2: Client Server
-   
-    - [ ] Capstone: you pay $1  per core-hour
-    - [ ] Discussion with open-ended practice questions?
+    - [ ] Do we need a capstone?
 
   - [ ] Module #3: Master Worker independent tasks
     - Data Locality
@@ -41,4 +39,6 @@ This is an outline of the current plan for new module organization for Thrust A 
       - [ ] Add mixed parallelism (data- and task-)
       - [ ] Develop simulator (update existing simulator?)
       - [ ] Discussion with open-ended practice questions?
+
+  -  Make a full pass to add more open-ended "discussion" questions?
  

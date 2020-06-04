@@ -1,5 +1,7 @@
 This is an outline of the current plan for new module organization for Thrust A of the Cybertraining grant.
 
+
+
 ### Meta-Module: Single-Core Computing
  
   - [X] Module #1: work/speed/time
@@ -23,22 +25,15 @@ This is an outline of the current plan for new module organization for Thrust A 
   - [X] Module #1: Networking  _(On site: Module C)_
     
   - [X] Module #2: Client Server
-    - [ ] Do we need a capstone?
 
   - [ ] Module #3: Master Worker independent tasks
-    - Data Locality
     - TODO: 
-      - [ ] Come with narrative
-      - [ ] Develop simulator
+      - [X] Come with narrative
+      - [X] Develop simulator
+      - [ ] Review the narrative
       - [ ] Discussion with open-ended practice questions?
 
-  - Module #4: Workflows
-    - TODO: 
-      - [ ] De-Cyberinfrastructure the narrative
-      - [ ] Come with narrative (update existing narrative)
-      - [ ] Add mixed parallelism (data- and task-)
-      - [ ] Develop simulator (update existing simulator?)
-      - [ ] Discussion with open-ended practice questions?
+  - [X] Module #4: Workflows
 
-  -  Make a full pass to add more open-ended "discussion" questions?
+  - [ ] Make a full pass to add more open-ended "discussion" questions,  activities/projects?
  

@@ -1,7 +1,5 @@
 This is an outline of the current plan for new module organization for Thrust A of the Cybertraining grant.
 
-
-
 ### Meta-Module: Single-Core Computing
  
   - [X] Module #1: work/speed/time
@@ -35,5 +33,6 @@ This is an outline of the current plan for new module organization for Thrust A 
 
   - [X] Module #4: Workflows
 
-  - [ ] Make a full pass to add more open-ended "discussion" questions,  activities/projects?
+  - [ ] Make a full pass to add more open-ended "discussion" questions, activities/projects?
+  - [ ] Also think of programming projects
  

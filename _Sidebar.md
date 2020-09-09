@@ -5,3 +5,7 @@
 [[Thrust B: Cyberinfrastructure Concepts]]
 
 [[Thrust C: Cyberinfrastructure Services]]
+
+[[Thrust D: Case Studies]]
+
+---

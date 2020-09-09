@@ -8,7 +8,19 @@
 ### List of MODULES
 
   - C.1. Batch Schedulers
+      - Web app front end: fake terminal in which  users type Slurm commands
+      - Server does simulation + time management
 
-  - ????e
+  - C.2. Clouds???
+      - User interface?
+
+  - C.3. Condor???
+      - User interface?
+  
+  - C.4. Hadoop???
+      - User interface?
+
+  - C.5. Pegasus/Workqueue
+      - User interface?
 
 ### SLO Map

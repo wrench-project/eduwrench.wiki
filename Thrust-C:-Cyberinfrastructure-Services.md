@@ -12,7 +12,7 @@
       - Server does simulation + time management
 
   - C.2. Clouds???
-      - User interface?
+      - No  interface, focus more on principles
 
   - C.3. Condor???
       - User interface?

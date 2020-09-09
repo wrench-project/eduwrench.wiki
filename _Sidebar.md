@@ -9,3 +9,5 @@
 [[Thrust D: Case Studies]]
 
 ---
+
+[[HowTo: Editing Figures]]

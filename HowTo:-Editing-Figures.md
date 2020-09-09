@@ -1,4 +1,4 @@
-# HowTo: Editing Figures 
+# Editing Figures 
 
 **Note**: To quickly edit any text content, open the svg in a text editor and edit the text directly. In most cases, the resulting svg will look fine. If it doesn't look exactly how you like, then use [Draw.io](https://www.draw.io/) (see below). 
 

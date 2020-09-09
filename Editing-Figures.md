@@ -1,38 +1,6 @@
-# How To Edit Figures
+# HowTo: Editing Figures 
 
 **Note**: To quickly edit any text content, open the svg in a text editor and edit the text directly. In most cases, the resulting svg will look fine. If it doesn't look exactly how you like, then use [Draw.io](https://www.draw.io/) (see below). 
-
-## Where Figures Are Stored
-
-Figures are stored at `wrench-pedagogic-modules/docs/public/img/activity_XXX`
-
-```
-├── public
-│   ├── apple-touch-icon-144-precomposed.png
-│   ├── css
-│   │   ├── custom.css
-│   │   ├── lanyon.css
-│   │   ├── poole.css
-│   │   └── syntax.css
-│   ├── favicon.ico
-│   ├── img
-│   │   ├── activity_0
-│   │   │   ├── dag.svg
-│   │   │   └── infrastructure.svg
-│   │   ├── activity_1
-│   │   │   ├── cyber_infrastructure.svg
-│   │   │   ├── scenario_2.svg
-│   │   │   └── workflow.svg
-│   │   ├── activity_2
-│   │   │   ├── cyber_infrastructure.svg
-│   │   │   ├── utilization.svg
-│   │   │   ├── wms.svg
-│   │   │   └── workflow.svg
-│   │   └── misc
-│   │       └── wrench_logo.png
-│   └── scripts
-│       └── d3.min.js
-```
 
 ## Importing Figures
 
@@ -48,7 +16,7 @@ To import and edit one of the SVG figures, follow these steps:
 
 ## Formatting
 
-All figures currently have the following formatting:
+All figures currently have the following formatting (this could be out of date):
 
  - Figure text font: Garamond
  - Figure text header size: 20 non bold
@@ -74,3 +42,7 @@ To export the SVG after you have made changes, follow these steps:
 ## Sourcing Icons
 
 Icons used in the figures can be found on draw.io by typing in the desired object (for example "tower server") into the search bar on the left toolbar and progressing through "More Results". 
+
+## Adding <span> tags for dynamic figures (in eduwrench/web/_includes/simulation_imgs)
+
+Often, we want the Simulation app to change elements of a figure when the user changes simulation input values. This is done "by hand", by adding <span class="xxx"> </span> tags in the .svg file, where "xxx" can then be used in the Javascript to modify the span content on-the-fly.

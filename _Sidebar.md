@@ -10,4 +10,6 @@
 
 ---
 
+[[Possible future features]]
+
 [[HowTo: Editing Figures]]

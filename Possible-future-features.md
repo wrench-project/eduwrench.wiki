@@ -1,0 +1,1 @@
+- Suggested by Thomas Fahringer: Make it possible to "keep" the results from a previous simulation invocation, so that one can compare with new simulator invocation results  (e.g., "side by side").

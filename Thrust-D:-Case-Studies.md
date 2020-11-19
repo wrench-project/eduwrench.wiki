@@ -1,4 +1,4 @@
-NAME OF THRUST: CASE-STUDIES
+
 
 - all case studies focus on issues related to provisioning/scheduling/
 

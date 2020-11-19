@@ -10,12 +10,18 @@
 ### List of MODULES
 
 B.1. CI Service Concept
-  - Fundamentals
-  - Managing Data
-  - Managing Computations
+  - Fundamentals (what's a service, overhead exists)
+  - Managing Data (data replicas)
+  - Managing Computations (different compute services, with disk)
 
-B.2. Data Locality and Integrity
+B.2. Data Integrity
+  - data corrupted at different levels...
 
-B.3. ???
+B.3. Notions of scheduling
+  - Some way to construct a scheduling strategy (coordinator-worker on steroid, perhaps task-dependencies, I/O, disks, etc.)
+  - optimize  different metrics: energy, execution time, throughput, etc.
+
+B.4. Steering workload executions [NOT HERE - THRUST D]
+
 
 ### SLO Map

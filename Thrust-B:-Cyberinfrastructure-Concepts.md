@@ -16,10 +16,10 @@ B.1. CI Service Concept
 
 B.2. Data Integrity
   - data corrupted at different levels...
-
-B.3. Notions of scheduling
-  - Some way to construct a scheduling strategy (coordinator-worker on steroid, perhaps task-dependencies, I/O, disks, etc.)
-  - optimize  different metrics: energy, execution time, throughput, etc.
+ 
+B.3. Clouds/Virtualization
+      - No  interface, focus more on principles
+      - What is it then?
 
 B.4. Steering workload executions [NOT HERE - THRUST D]
 

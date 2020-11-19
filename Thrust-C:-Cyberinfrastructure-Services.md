@@ -7,20 +7,18 @@
 
 ### List of MODULES
 
-  - C.1. Batch Schedulers
-      - Web app front end: fake terminal in which  users type Slurm commands
+  - C.1. Batch Schedulers [Herman Li]
+      - Web app front end: fake terminal in which users type Slurm commands
       - Server does simulation + time management
 
-  - C.2. Clouds???
-      - No  interface, focus more on principles
+  - C.2. Condor [Model it after what Herman has implemented]
+      - User interface: in the terminal just like the Batch Scheduler simulator
+      - Use the Batch Scheduler stuff as a blueprint for this as well
+ 
 
-  - C.3. Condor???
-      - User interface?
-  
-  - C.4. Hadoop???
+  - C.3. Hadoop???  [NOT FOR NOW]
       - User interface?
 
-  - C.5. Pegasus/Workqueue
-      - User interface?
+  - C.6. Pegasus/Workqueue/Parsl [NOT FOR NOW]
 
 ### SLO Map

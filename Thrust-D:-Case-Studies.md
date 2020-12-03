@@ -19,35 +19,36 @@ D.1. Case-Study: configuring the platform/services
     - User tags which tasks or groups of tasks should run where
   - The WMS merely implements that (it doesn't implement any actual scheduling algorithm overall)
      - Greedy scheduling on each platform
-  - Energy in output? 
+  - Output: time, $, CO2
 
   - TAB #1: 
     - Picture of the Workflow: Epigenomic (pick a size)
     - Picture of the cluster
-          - some number of hosts with nyumber of cores (enough cores to run full sub-structure on a node?)
+          - some number of hosts with number of cores (enough cores to run full sub-structure on a node?)
           - a local storage with all input data
     - Describe the WMS as using greedy/list-scheduling
     - Run it a few times, and see how long it takes
     - What do we do that's interesting here? 
     - Scheduling: blevel (whatever)
     - Input:
-        - number of nodes in cluster to turn on and or to downclock
-        - downclocking with DFVS? 
+        - number of nodes in cluster to turn on
+        - downclocking with DVFS? 
     - Output:
         - execution time
         - Gantt chart
-        - Energy consumption -> monetary cost and carbon footprint (with energy consumption from standard power company)
+        - $ cost, CO2 emissions
+        - Pareto front based on tons of simulations.... 
     - Questions:
         - Multiple scenarios: configure the cluster to achieve goals
              - fastest
-             - cheapest while running on no more than XX hours
+             - cheapest while running on no more than XX hours / CO2 
              - Is it better to turn down two hosts or to download clock all hosts?
        
    - TAB #2: Now we have a cloud!
        - The cloud has infinite resources, and charges hourly, connected via some bandwidth
        - Only one kind of VMs
        - Input: How many VMs should we lease and how should we partition the workflow?
-       - Output: Time + Cost + Carbon Footprint
+       - Output: Time + Cost + CO2
 
 
 

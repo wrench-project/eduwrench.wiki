@@ -53,22 +53,22 @@ D.1. Case-Study: Workflow on local cluster + cloud + Energy/CO2
 D.2. Case-Study: Teimplementing the application:  Local + Batch   (+ Energy/Co2 as above)
 
   - Given platform:
-        - Local two machines (BareMetal)
-            - some number of cores
-            - CO2  (electrical bill for both local and remote)
+     - Local two machines (BareMetal)
+         - some number of cores
+         - CO2  (electrical bill for both local and remote)
 
-        - Remote cluster: Batch with background load -
-            - Cost in $ per CPU hour: it's really an allocation for which you pay total + CO2 (nice power plant solar?)
-            - CAN'T HAVE MORE THAN 4 PENDING/RUNNING JOBS!
-               - Evan's paper - light
-            - Question: what do we know about the load?
-              - Perhaps a deterministic load and we say: the app has can start at 3PM each day but must be complete by 7AM, and batch load is lower at night?
-              - perhaps just non-deterministic and show distributions over multiple runs?
-                - leading to a "look at the load and decide what to do" strategy?  could be interesting
+      - Remote cluster: Batch with background load -
+          - Cost in $ per CPU hour: it's really an allocation for which you pay total + CO2 (nice power plant solar?)
+          - CAN'T HAVE MORE THAN 4 PENDING/RUNNING JOBS!
+             - Evan's paper - light
+          - Question: what do we know about the load?
+          - Perhaps a deterministic load and we say: the app has can start at 3PM each day but must be complete by 7AM, and batch load is lower at night?
+          - perhaps just non-deterministic and show distributions over multiple runs?
+              - leading to a "look at the load and decide what to do" strategy?  could be interesting
 
         - Application: 1 sequential program
                 I (big)  -> T -> O1 (tiny):
-                    - GOAL: Run it 1000 times before the end of the month (today is the 1st)
+                 - GOAL: Run it 1000 times before the end of the month (today is the 1st)
                     - Can be parallelized as a a bunch of sequential tasks I->Tx->Ox and then just concatenate output (free)
                        - TIME TO IMPLEMENT: ONE DAY
 

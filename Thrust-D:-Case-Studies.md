@@ -50,46 +50,42 @@ D.1. Case-Study: Workflow on local cluster + cloud + Energy/CO2
        - Output: Time + Cost + CO2
 
 
-D.2. Case-Study: Teimplementing the application:  Local + Batch   (+ Energy/Co2 as above)
+D.2. Case-Study: Reimplementing the application:  Local + Batch   (+ Energy/Co2 as above)
 
   - Given platform:
-     - Local two machines (BareMetal)
-         - some number of cores
-         - CO2  (electrical bill for both local and remote)
+    - Local two machines (BareMetal)
+      - some number of cores
+      - CO2  (electrical bill for both local and remote)
 
-      - Remote cluster: Batch with background load -
-          - Cost in $ per CPU hour: it's really an allocation for which you pay total + CO2 (nice power plant solar?)
-          - CAN'T HAVE MORE THAN 4 PENDING/RUNNING JOBS!
-             - Evan's paper - light
-          - Question: what do we know about the load?
-          - Perhaps a deterministic load and we say: the app has can start at 3PM each day but must be complete by 7AM, and batch load is lower at night?
-          - perhaps just non-deterministic and show distributions over multiple runs?
-              - leading to a "look at the load and decide what to do" strategy?  could be interesting
+    - Remote cluster: Batch with background load -
+      - Cost in $ per CPU hour: it's really an allocation for which you pay total + CO2 (nice power plant solar?)
+      - CAN'T HAVE MORE THAN 4 PENDING/RUNNING JOBS!
+         - Evan's paper - light
+      - Question: what do we know about the load?
+         - Perhaps a deterministic load and we say: the app has can start at 3PM each day but must be complete by 7AM, and batch load is lower at night?
+         - perhaps just non-deterministic and show distributions over multiple runs?
+            - leading to a "look at the load and decide what to do" strategy?  could be interesting
 
-        - Application: 1 sequential program
-                I (big)  -> T -> O1 (tiny):
-                 - GOAL: Run it 1000 times before the end of the month (today is the 1st)
-                    - Can be parallelized as a a bunch of sequential tasks I->Tx->Ox and then just concatenate output (free)
-                       - TIME TO IMPLEMENT: ONE DAY
+    - Application: 1 sequential program: I (big)  -> T -> O1 (tiny):
+       - GOAL: Run it 1000 times before the end of the month (today is the 1st)
+       - Can be parallelized as a a bunch of sequential tasks I->Tx->Ox and then just concatenate output (free)
+         - TIME TO IMPLEMENT: ONE DAY
 
-                    - More work can be done to make each task multi-threaded:
-                       - TIME TO IMPLEMENT: ONE WEEK
-                          - with 2 threads with 1.5 efficiency
-                          - with 4 threads with 1.25 efficiency
-                          - Beyond not worth it
+       - More work can be done to make each task multi-threaded:
+         - TIME TO IMPLEMENT: ONE WEEK
+           - with 2 threads with 1.5 efficiency
+           - with 4 threads with 1.25 efficiency
+           - Beyond not worth it
 
-                    GOOD FOR BATCH
-                        - Send I to cluster first, then
-                        - How to group things into jobs?
-                            - FIXED:
-                                - 1 TOTAL job
-                                - 1 job per task
-                                - Bundle tasks for 1-node jobs
-                                - As for multiple nodes?
-                            - SMART:
-                                - Look at load, and decide what to do...
-                                - TIME TO IMPLEMENT: ONE DAY
-
+        - If using batch: send I to cluster and then: "How to group things into jobs?"
+          - FIXED:
+            - 1 TOTAL job
+            - 1 job per task
+            - Bundle tasks for 1-node jobs
+            - Ask for multiple nodes?
+           - SMART:
+             - Look at load, and decide what to do...
+             - TIME TO IMPLEMENT: ONE DAY
 
 
 D.3. Case-Study: focus on Scheduling

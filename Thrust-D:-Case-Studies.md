@@ -1,13 +1,12 @@
 
 
-- all case studies focus on issues related to provisioning/scheduling/
+- All case studies focus on issues related to provisioning/scheduling/
 
 ### List of SLOs
 
 ### List of MODULES
 
-
-D.1. Case-Study: configuring the platform/services
+D.1. Case-Study: Workflow on local cluster + cloud
   - Application: Workflow from WorkflowHub
     - Which workflow applications to use?  
       - May be good to have several versions of this case-study for different workflow types
@@ -52,7 +51,6 @@ D.1. Case-Study: configuring the platform/services
 
 
 
-
 D.2. Case-Study: configuring the application
   - Application workload [modify the configuration]
   - Give a platform and a set of service [fixed]
@@ -64,6 +62,7 @@ D.3. Case-Study: focus on Scheduling
 D.4. Failures?
 
 D.5. Energy?
+  - Energy can be a theme in all previous activities
 
 
 ### SLO Map

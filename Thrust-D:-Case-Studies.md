@@ -5,43 +5,68 @@
 
 ### List of MODULES
 
-D.1. Case-Study: Workflow on local cluster + cloud + Energy/CO2
+#### D.1. Case-Study: Workflow on local cluster + cloud + Energy/CO2
 
   - Application: Workflow from WorkflowHub
     - Which workflow applications to use?
       - May be good to have several versions of this case-study for different workflow types
-  - One local X-node cluster (BareMetalService)
+    - Initially: make up some "whatever" workflow to test things out
+      - e.g., using the wrench::Workflow::addTask()/addFile() API
+  
+  - One local X-node, each node with Y cores, cluster (BareMetalComputeService)
+      - X and Y are command-line arguments to the simulator
+
   - One cloud on which one can lease various kinds of VMs for cost (by the hour)
-  - One budget to not overcome
+      - specified by command-line arguments, we'll see how
+
+  - One budget to not overcome (in dollars)
+      - specified by command-line arguments
+
   - Question: what should you do?
     - How many VMs of what types for how many hours (within budget)
+       - specified by command-line arguments
     - User tags which tasks or groups of tasks should run where
+       - specified by command-line arguments
+
+  - COMMAND-LINE ARGUMENTS: When it gets too complicated, switch to 
+     - a json file?
+     - a "json string" pass to stdin of the simulator?
+
   - The WMS merely implements that (it doesn't implement any actual scheduling algorithm overall)
      - Greedy scheduling on each platform
-  - Output: time, $, CO2
+ 
+  - Output: time, $ (include power bill!), "energy" (CO2 footprint, total joule power consumption
+    - on the cloud: don't pay for power (pay for the VMs already)
+    - on the local cluster: pay for power with some power bill model
 
-  - TAB #1:
-    - Picture of the Workflow: Epigenomic (pick a size)
-    - Picture of the cluster
+  - TAB #1: NO REMOTE CLOUD, ONLY LOCAL DEDICATED CLUSTER
+    - UI:
+      - Picture of the Workflow: Epigenomic (pick a size)
+      - Picture of the cluster
           - some number of hosts with number of cores (enough cores to run full sub-structure on a node?)
           - a local storage with all input data
-    - Describe the WMS as using greedy/list-scheduling
+      - Describe the WMS as using greedy/list-scheduling
     - Run it a few times, and see how long it takes
     - What do we do that's interesting here?
     - Scheduling: blevel (whatever)
+
     - Input:
-        - number of nodes in cluster to turn on
-        - downclocking with DVFS?
-    - Output:
+        - number of nodes in cluster to turn on (from the simulator's perspective: just the number of nodes in the cluster)
+        - downclocking with DVFS seems like a good idea
+           - passed to the simulator via "command-line"
+ 
+   - Output:
         - execution time
         - Gantt chart
         - $ cost, CO2 emissions
         - Pareto front based on tons of simulations....
+
     - Questions:
         - Multiple scenarios: configure the cluster to achieve goals
              - fastest
              - cheapest while running on no more than XX hours / CO2
              - Is it better to turn down two hosts or to download clock all hosts?
+
 
    - TAB #2: Now we have a cloud!
        - The cloud has infinite resources, and charges hourly, connected via some bandwidth
@@ -50,7 +75,7 @@ D.1. Case-Study: Workflow on local cluster + cloud + Energy/CO2
        - Output: Time + Cost + CO2
 
 
-D.2. Case-Study: Reimplementing the application:  Local + Batch   (+ Energy/Co2 as above)
+#### D.2. Case-Study: Reimplementing the application:  Local + Batch   (+ Energy/Co2 as above)
 
   - Given platform:
     - Local two machines (BareMetal)
@@ -88,7 +113,7 @@ D.2. Case-Study: Reimplementing the application:  Local + Batch   (+ Energy/Co2 
              - TIME TO IMPLEMENT: ONE DAY
 
 
-D.3. Case-Study: focus on Scheduling
+#### D.3. Case-Study: focus on Scheduling
   - Some way to construct a scheduling strategy (coordinator-worker on steroid, perhaps task-dependencies, I/O, disks, etc.)
   - optimize  different metrics: energy, execution time, throughput, etc.
 

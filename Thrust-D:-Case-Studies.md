@@ -10,8 +10,8 @@
   - Application: Workflow from WorkflowHub
     - Which workflow applications to use?
       - May be good to have several versions of this case-study for different workflow types
-    - Initially: make up some "whatever" workflow to test things out
-      - e.g., using the wrench::Workflow::addTask()/addFile() API
+      - Montage
+      - Epigenomics
   
   - One local X-node, each node with Y cores, cluster (BareMetalComputeService)
       - X and Y are command-line arguments to the simulator
@@ -28,10 +28,6 @@
     - User tags which tasks or groups of tasks should run where
        - specified by command-line arguments
 
-  - COMMAND-LINE ARGUMENTS: When it gets too complicated, switch to 
-     - a json file?
-     - a "json string" pass to stdin of the simulator?
-
   - The WMS merely implements that (it doesn't implement any actual scheduling algorithm overall)
      - Greedy scheduling on each platform
  
@@ -41,20 +37,18 @@
 
   - TAB #1: NO REMOTE CLOUD, ONLY LOCAL DEDICATED CLUSTER
     - UI:
-      - Picture of the Workflow: Epigenomic (pick a size)
+      - Picture of the Workflow
       - Picture of the cluster
           - some number of hosts with number of cores (enough cores to run full sub-structure on a node?)
           - a local storage with all input data
       - Describe the WMS as using greedy/list-scheduling
-    - Run it a few times, and see how long it takes
-    - What do we do that's interesting here?
-    - Scheduling: blevel (whatever)
-
+    
+   
     - Input:
         - number of nodes in cluster to turn on (from the simulator's perspective: just the number of nodes in the cluster)
-        - downclocking with DVFS seems like a good idea
-           - passed to the simulator via "command-line"
+        - pstates, CO2, $
  
+
    - Output:
         - execution time
         - Gantt chart
@@ -62,10 +56,14 @@
         - Pareto front based on tons of simulations....
 
     - Questions:
-        - Multiple scenarios: configure the cluster to achieve goals
-             - fastest
-             - cheapest while running on no more than XX hours / CO2
-             - Is it better to turn down two hosts or to download clock all hosts?
+        - Activity #1: Run as fast as possible (max pstate)  ---> runs in 10 hours (or whatever it is)
+               - See the time, $, CO2
+        - Activity #2: Your boss says it has to run in 24 hours
+               - Option #1: turn off some cluster nodes and not use them  ---> binary search find do it with 4 nodes
+               - Option #2: downclock all cluster nodes  ---> binary search find 1.2GHz
+               - What about $ and CO2?
+               - Conclude on what you should do?
+
 
 
    - TAB #2: Now we have a cloud!

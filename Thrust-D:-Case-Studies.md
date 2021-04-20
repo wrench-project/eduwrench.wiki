@@ -44,25 +44,54 @@
       - Describe the WMS as using greedy/list-scheduling
     
    
-    - Input:
-        - number of nodes in cluster to turn on (from the simulator's perspective: just the number of nodes in the cluster)
-        - pstates, CO2, $
- 
+ Input parameters to the simulator
+    - [FIXED] workflow: fixed to be big Montage workflow
+    - [FIXED] number of cores per node: fixed at 8
 
-   - Output:
-        - execution time
-        - Gantt chart
-        - $ cost, CO2 emissions
-        - Pareto front based on tons of simulations....
+    - number nodes that are powered on: 1 - 64
+    - pstate of all hosts that are powered on
 
-    - Questions:
-        - Activity #1: Run as fast as possible (max pstate)  ---> runs in 10 hours (or whatever it is)
-               - See the time, $, CO2
-        - Activity #2: Your boss says it has to run in 24 hours
-               - Option #1: turn off some cluster nodes and not use them  ---> binary search find do it with 4 nodes
-               - Option #2: downclock all cluster nodes  ---> binary search find 1.2GHz
-               - What about $ and CO2?
-               - Conclude on what you should do?
+Output:
+    - execution time
+    - $cost
+    - CO2 cost
+
+
+Look at:
+    - 3-D plot of exec time vs. nodes/pstates
+    - 3-D plot of $ vs. nodes/pstate
+    - 3-D plot of CO2 vs. nodes/pstate (scaling of the $ plot)
+
+Based on that: come with interesting activities
+
+Questions:
+    - Activity #1: Run as fast as possible (all nodes, max pstate)
+                ---> runs in XXX hours (or whatever it is)
+                - See the time, $, CO2
+
+    - Activity #2: Your boss says it has to run in YYYY > XXXX hours
+           - Option #1: turn off some cluster nodes and not use them  --->
+                         binary search find do it with XXX nodes
+           - Option #2: downclock all cluster nodes  --->
+                         binary search find XXXX GHz
+
+           - What about $ and CO2?
+           - Conclude on what you should do?
+
+    - Activity #3: combine the two?
+
+            - STEP ONE: PICK A NON-STUPID # OF HOSTS
+                - Parallel efficiency > XXX%
+                        - run with 1 node: T(1)
+                        - run with n nodes: T(n)
+                        - efficiency: (T(1)/T(n))/n
+                        - binary research for efficiency >= XXX%
+
+            - STEP TWO: PICK THE CLOCK RATE
+                - Binary search
+
+            - By the way, with the BEST option, it's possible to get a $ of $XXX (we know this because we've run it exhaustively)
+
 
 
 

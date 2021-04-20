@@ -13,14 +13,10 @@
       - Montage
       - Epigenomics
   
-  - One local X-node, each node with Y cores, cluster (BareMetalComputeService)
-      - X and Y are command-line arguments to the simulator
-
+  - One local 128-node, each node with 8 cores, cluster (BareMetalComputeService)
+      
   - One cloud on which one can lease various kinds of VMs for cost (by the hour)
-      - specified by command-line arguments, we'll see how
-
-  - One budget to not overcome (in dollars)
-      - specified by command-line arguments
+     
 
   - Question: what should you do?
     - How many VMs of what types for how many hours (within budget)

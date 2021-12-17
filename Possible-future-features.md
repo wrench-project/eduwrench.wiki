@@ -1,6 +1,6 @@
 ## Features to implement in the short term
 
-Below are short descriptions of desirable features to be implemented in the EduWRENCH Web site. The are loosely sorted by decreasing important/priority. A lot of the features below require the development of a "user database" in which we store all kinds of information regarding past usage of the site by users.
+Below are short descriptions of desirable features to be implemented in the EduWRENCH Web site. The are loosely sorted by decreasing important/priority. A lot of the features below require the development of a "user database" in which we store all kinds of information regarding past usage of the site by users. **The descriptions below are not 100% specified / clear, and design choices will have to be made (and entered in this page if relevant)**
 
 #### Better practice question widgets:
 
@@ -37,18 +37,17 @@ Below are short descriptions of desirable features to be implemented in the EduW
     - Whatever is mentioned in the above proposed enhancements
     - Whether tab was visited or not (show green check-mark on list of modules perhaps)
     - For each tab:
-       - #Simulations ran
-       - # of revealed practice question answers
-         - # of give ups
-         - # of "correct"
+       - Number of Simulations ran
+       - Number of revealed practice question answers
+         - Number of give ups
+         - Number of "correct"
 
 #### Add a page about "user feedback"
 
   - This page should display summary statistics from the user database
-     - # students / #prof /
+     - Number of studentss /  Number of profs /
      - usage throughout time etc.
      - for each module: rank the quality
-
 
 #### Simulation button should be disabled until output is available
 

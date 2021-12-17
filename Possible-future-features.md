@@ -1,4 +1,4 @@
-### Desirable/Needed Web site features
+## Features to implement in the short term
 
 Below are short descriptions of desirable features to be implemented in the EduWRENCH Web site. The are loosely sorted by decreasing important/priority. A lot of the features below require the development of a "user database" in which we store all kinds of information regarding past usage of the site by users.
 
@@ -62,7 +62,8 @@ Below are short descriptions of desirable features to be implemented in the EduW
   - Makes it possible to deal with usage statistics by having the front-end JS call the database...
 
 ---
-### Longer-term, more ambitious ideas
+
+## Longer-term, more ambitious ideas that would require more time/people/funding more likely
 
 - Suggested by Thomas Fahringer: Make it possible to "keep" the results from a previous simulation invocation, so that one can compare with new simulator invocation results  (e.g., "side by side").
 

@@ -7,7 +7,10 @@
     - Conservative vs. non-conservative backfilling
 
   - C.2. Google Cloud Functions
-    - Register a few functions
+    - Scenario: some streaming service to do something?
+    - Scenario: a data-science/AI/visualization service? Real-time video analysis...
+       - Run the model, but also visualize it, and data flows from one to another
+    - Register a few functions, some are cheap, some are expensive, some require a lot of data, some not
     - Perhaps a few dependencies as in Google Workflow?
     - Provision instances with min-max values
     - Deal with $ charging

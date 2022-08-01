@@ -1,14 +1,8 @@
-This Wiki page describes features that should be implemented in EduWRENCH to improve user experience and/or software maintainability. The features are loosely sorted by decreasing important/priority. **The descriptions below are not 100% specified / clear, and design choices will have to be made (and entered in this page if relevant)**
+This Wiki page describes features that should be implemented in EduWRENCH to improve user experience and/or software maintainability. **The descriptions below are not 100% specified / clear, and design choices will have to be made (and entered in this page if relevant)**
 
 ## Short-term features
 
-These are to be implemented over the course of a semester (e.g., as part of a capstone project). 
-
-#### Reveal content only when logged in
-
-  - If a user has not logged in, then some parts of the content should be be accessible and instead of "please log in" message should show up. That should include all simulations and practice questions, and perhaps other parts of the content
-  - A simple component/function/whatever should be created to allow the above and do essentially a big if-then-else to either show the relevant content or show the "please log in message". This is already implemented for the simulation activities (see the `auth == true ?` ternary operator in the code of all tabs that include a simulation activity).
-  - The goal is that it becomes easy to modify a tab's code to include/exclude whole sections of content based on whether the use is logged in or not
+These are to be implemented over the course of a semester (e.g., as part of a capstone project). There are loosely sorted by increasing order of difficulty / amount of work. 
 
 
 #### Simulation button should be disabled until output is available
@@ -16,6 +10,20 @@ These are to be implemented over the course of a semester (e.g., as part of a ca
   - This is more of a bug fix, but it's annoying for some simulations that take a little bit of time to run
   - This has already been implemented for the simulations in some modules, for instance the C.2 module. This should be generalized and applied to all simulations. 
 
+
+#### Reveal content only when logged in
+
+  - If a user has not logged in, then some parts of the content should be be accessible and instead of "please log in" message should show up. That should include all simulations and practice questions, and perhaps other parts of the content
+  - A simple component/function/whatever should be created to allow the above and do essentially a big if-then-else to either show the relevant content or show the "please log in message". This is already implemented for the simulation activities (see the `auth == true ?` ternary operator in the code of all tabs that include a simulation activity).
+  - The goal is that it becomes easy to modify a tab's code to include/exclude whole sections of content based on whether the use is logged in or not
+
+#### Tab URLs
+ 
+  - We haven't been able to figure out (yet) how to include hyperlinks to tabs instead of to overall modules. This would be useful and improve user experience.
+
+#### Module explorer
+
+  - It would be great for the site to include a visualization of the modules as a graph with dependency arrows, and tooltips that pop up when hovering, so that users get a sense of the whole content at a glance
 
 #### Batch scheduling module in the browser
 
@@ -39,23 +47,6 @@ These are to be implemented over the course of a semester (e.g., as part of a ca
   - This could be a very large project/effort, that should absolutely reuse existing JavaScript viz library/tools.
  
 
-#### Module explorer
-
-  - It would be great for the site to include a visualization of the modules as a graph with dependency arrows, and tooltips that pop up when hovering, so that users get a sense of the whole content at a glance
-
-#### Tab URLs
- 
-  - We haven't been able to figure out (yet) how to include hyperlinks to tabs instead of to overall modules. This would be useful and improve user experience.
-
-#### Better simulation output
-
-  - Some simulations could benefit from custom/improved visualization
-
-
-
-
-
- 
 
 ---
 

@@ -22,7 +22,7 @@ These are to be implemented over the course of a semester (e.g., as part of a ca
   - Module C.1 is a bit different, as the user must start a local docker container in which the simulation runs
   - Currently, the instructions say that the user should connect to a local web page (i.e., http://localhost:xxxx/) to see the simulation activity, which is a bit clunky
   - Instead, it would be great for the simulation activity to run in the browser, integrated with the EduWRENCH Web page
-  - If no container is not started, then print "start your container!"
+  - If no container is started, then some "start your container!" message should be displayed
   - There may be technical difficulties here, but in principle it should work
   - This will then make it possible to update the simulation counts in the database since the JavaScript front end will be able to place requests to the backend server like for all other simulation activities. 
 

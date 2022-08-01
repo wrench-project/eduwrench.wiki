@@ -2,7 +2,7 @@ This Wiki page describes features that should be implemented in EduWRENCH to imp
 
 ## Short-term features
 
-These are to be implemented over the course of a semester, as part of a capstone project.
+These are to be implemented over the course of a semester (e.g., as part of a capstone project). 
 
 #### Reveal content only when logged in
 

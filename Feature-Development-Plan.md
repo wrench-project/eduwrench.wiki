@@ -26,6 +26,7 @@ These are to be implemented over the course of a semester (e.g., as part of a ca
 
   - It would be great for the site to include a visualization of the modules as a graph with dependency arrows, and tooltips that pop up when hovering, so that users get a sense of the whole content at a glance
   - This would replace the "Modules" page (which for now just shows the same Module list as the EduWRENCH homepage)
+  - A likely good drawing library to use to do this would be [Cytoscape](https://js.cytoscape.org/).
 
 #### Batch scheduling module in the browser
 
